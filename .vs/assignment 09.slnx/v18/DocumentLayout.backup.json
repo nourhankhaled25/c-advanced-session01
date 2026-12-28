@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nour\\source\\repos\\c-advanced-session01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E19E3A0-56AA-3CC3-2D4F-1BE4F20BF5FF}|assignment 09\\assignment 09.csproj|c:\\users\\nour\\source\\repos\\c-advanced-session01\\assignment 09\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E19E3A0-56AA-3CC3-2D4F-1BE4F20BF5FF}|assignment 09\\assignment 09.csproj|solutionrelative:assignment 09\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E19E3A0-56AA-3CC3-2D4F-1BE4F20BF5FF}|assignment 09\\assignment 09.csproj|c:\\users\\nour\\source\\repos\\c-advanced-session01\\assignment 09\\assignment 09.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0E19E3A0-56AA-3CC3-2D4F-1BE4F20BF5FF}|assignment 09\\assignment 09.csproj|solutionrelative:assignment 09\\assignment 09.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nour\\source\\repos\\c-advanced-session01\\assignment 09\\Program.cs",
+              "RelativeDocumentMoniker": "assignment 09\\Program.cs",
+              "ToolTip": "C:\\Users\\nour\\source\\repos\\c-advanced-session01\\assignment 09\\Program.cs",
+              "RelativeToolTip": "assignment 09\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T22:01:54.375Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "assignment 09.csproj",
+              "DocumentMoniker": "C:\\Users\\nour\\source\\repos\\c-advanced-session01\\assignment 09\\assignment 09.csproj",
+              "RelativeDocumentMoniker": "assignment 09\\assignment 09.csproj",
+              "ToolTip": "C:\\Users\\nour\\source\\repos\\c-advanced-session01\\assignment 09\\assignment 09.csproj",
+              "RelativeToolTip": "assignment 09\\assignment 09.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-15T00:46:01.367Z",
+              "OwnerCaption": "assignment 09.csproj"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
